@@ -14,6 +14,7 @@ def main():
     #     else:
     #         counts[i] = 1
 
+
 def get_words(address):
     with open(address, "r", encoding="utf-8") as file:
               return [word for line in file for word in line.split()]
